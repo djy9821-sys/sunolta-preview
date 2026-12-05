@@ -1,0 +1,28 @@
+# ရေဒလက်လေပေးစက် ဖရိန်
+
+SUNOLTA ရေဒလက်လေပေးစက်များအတွက် အပိုပစ္စည်း။ အရွယ်အစား: အထူ 1.5 mm / 1.1 mm။ အသုံးပြုသည့်စက်: မော်ဒယ်အလိုက်။ အလေးချိန်: ရေဒလက်ဘီး 4 လုံးအတွက်: 5.3 kg ခန့်။ စက်တစ်လုံးလျှင် လိုအပ်သော အရေအတွက်သည် မော်ဒယ်၏ ဖွဲ့စည်းပုံအတိုင်း ဖြစ်သည်။ ရေဒလက်ဘီးအရွယ်အစား သုံးမျိုးရှိသည်။ ယင်းတို့မှာ စံမော်ဒယ် 64 cm (အကြီးဆုံး)၊ တစ်ဆက်တည်းဖော့တုံးမော်ဒယ် 50 cm နှင့် အမြန်နှုန်းမြင့်မော်ဒယ် 45 cm တို့ဖြစ်သည်။ ဈေးနှုန်းကို မေးမြန်းနိုင်ပါသည်။ သင့်လေပေးစက်၏ မော်ဒယ်နှင့် လိုအပ်သော အရေအတွက်ကို ကျွန်ုပ်တို့ထံ ပေးပို့ပါ။
+
+- URL: https://sunolta.shop/mm/products/paddle-wheel-frame
+- Availability: Out of stock
+
+## Variants
+
+Prices are excl. VAT. Company accounts may see negotiated prices after signing in.
+
+| Options | SKU | Price | Availability | Variant ID |
+| --- | --- | --- | --- | --- |
+
+
+## Buy
+
+- Add to cart: POST `quantity[{variant_id}]={n}` (form-encoded, one field per variant) to https://sunolta.shop/mm/cart/add
+- Checkout link: https://sunolta.shop/buy/{variant_id}:{quantity}?context/address_country=MM
+- Larger orders can request a quote from the cart after signing in to a company account.
+
+## Policies
+
+- [Shipping information](https://sunolta.shop/mm/shipping)
+- [Return policy](https://sunolta.shop/mm/returns)
+- [Terms of service](https://sunolta.shop/mm/terms)
+- [Privacy policy](https://sunolta.shop/mm/privacy)
+- [Contact](https://sunolta.shop/mm/contact)
