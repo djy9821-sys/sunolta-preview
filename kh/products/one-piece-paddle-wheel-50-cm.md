@@ -1,0 +1,28 @@
+# កង់​វាយ​ទឹក​ម៉ូដែល​ពោង​ដុំ​តែមួយ Ø 50 cm
+
+គ្រឿងបន្លាស់​សម្រាប់​ម៉ាស៊ីន​វាយ​ទឹក SUNOLTA។ ទំហំ៖ Ø 50 cm។ ប្រើ​សម្រាប់៖ SC05 ម៉ូដែល​ពោង​ដុំ​តែមួយ។ ចំនួន​ក្នុង​មួយ​គ្រឿង អាស្រ័យ​តាម​រចនាសម្ព័ន្ធ​របស់​ម៉ូដែល។ កង់​វាយ​ទឹក​មាន​បី​ទំហំ៖ ម៉ូដែល​ស្តង់ដារ 64 cm (ធំ​ជាង​គេ), ម៉ូដែល​ពោង​ដុំ​តែមួយ 50 cm និង​ម៉ូដែល​ល្បឿន​លឿន 45 cm។ សូម​ទាក់ទង​សួរ​តម្លៃ៖ សូម​ផ្ញើ​ម៉ូដែល​ម៉ាស៊ីន​បង្កើន​អុកស៊ីសែន​របស់​លោកអ្នក និង​ចំនួន​ដែល​ត្រូវការ មក​យើងខ្ញុំ។
+
+- URL: https://sunolta.shop/kh/products/one-piece-paddle-wheel-50-cm
+- Availability: Out of stock
+
+## Variants
+
+Prices are excl. VAT. Company accounts may see negotiated prices after signing in.
+
+| Options | SKU | Price | Availability | Variant ID |
+| --- | --- | --- | --- | --- |
+
+
+## Buy
+
+- Add to cart: POST `quantity[{variant_id}]={n}` (form-encoded, one field per variant) to https://sunolta.shop/kh/cart/add
+- Checkout link: https://sunolta.shop/buy/{variant_id}:{quantity}?context/address_country=KH
+- Larger orders can request a quote from the cart after signing in to a company account.
+
+## Policies
+
+- [Shipping information](https://sunolta.shop/kh/shipping)
+- [Return policy](https://sunolta.shop/kh/returns)
+- [Terms of service](https://sunolta.shop/kh/terms)
+- [Privacy policy](https://sunolta.shop/kh/privacy)
+- [Contact](https://sunolta.shop/kh/contact)
