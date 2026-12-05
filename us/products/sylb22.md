@@ -1,0 +1,42 @@
+# SYLB22 Aeration Inverter Aerator 2.2 kW
+
+Aeration inverter aerator, 2.2 kW. It adds oxygen and improves the pond bottom. The underwater impeller rolls the water and brings it into full contact with air, raising dissolved oxygen quickly; it also lifts bottom water and reduces the build-up of harmful gases at the pond bottom. Oxygen capacity ≥3.2 kg O₂/h, for about 3,000–3,500 m² of pond per unit (reference); aeration efficiency SAE ≥1.4 kg O₂/kWh. Supplied as a complete unit: motor, aeration impeller, bracket with 3 legs and float. Carbon steel for freshwater ponds; 304 stainless steel for seawater and brackish water (316 on request). 50 Hz or 60 Hz. 380 V, or 220 V as model SYLB22A.
+
+**Why a SUNOLTA inverter aerator**
+- Inverter drive: no motor burn-out on phase loss, no speed drop; runs steadily over a wide voltage range.
+- Maintenance-free: no gearbox and no oil to change; simple installation and little daily care.
+- Energy saving: 10–40 % less electricity than conventional aerators of the same power.
+- Flexible speed: multi-step speed control to suit different species and growth stages.
+- Strong oxygenation: good bottom-water improvement; oxygenation reaches 2–5 m deep.
+- Smart control, optional: an IoT module for remote on/off, speed control, timers, fault alerts and live status on your phone.
+
+**Sizing**
+Reference areas are a starting point. Aeration need depends on species, stocking density, production target, water temperature and water quality; intensive shrimp ponds need more power per hectare. Send us pond size, depth, species and stocking density and we propose a layout.
+
+- URL: https://sunolta.shop/us/products/sylb22
+- Availability: In stock
+
+## Variants
+
+Prices are excl. VAT. Company accounts may see negotiated prices after signing in.
+
+| Options | SKU | Price | Availability | Variant ID |
+| --- | --- | --- | --- | --- |
+| Material: Carbon steel, Voltage: 380 V | SYLB22-CS | $249 | In stock | `variant_01M8C4B0KRVW5FBNR6XEE4S63G` |
+| Material: 304 stainless steel, Voltage: 380 V | SYLB22-SS | $261 | In stock | `variant_01M8C4B0KSR4EFHGTQG0SVCW9X` |
+| Material: Carbon steel, Voltage: 220 V | SYLB22A-CS | $257 | In stock | `variant_01M8C4B0KSEHCNCSP43VTX0H9F` |
+| Material: 304 stainless steel, Voltage: 220 V | SYLB22A-SS | $269 | In stock | `variant_01M8C4B0KS5HPR0CP6F7DFZZ7Q` |
+
+## Buy
+
+- Add to cart: POST `quantity[{variant_id}]={n}` (form-encoded, one field per variant) to https://sunolta.shop/us/cart/add
+- Checkout link: https://sunolta.shop/buy/{variant_id}:{quantity}?context/address_country=US
+- Larger orders can request a quote from the cart after signing in to a company account.
+
+## Policies
+
+- [Shipping information](https://sunolta.shop/us/shipping)
+- [Return policy](https://sunolta.shop/us/returns)
+- [Terms of service](https://sunolta.shop/us/terms)
+- [Privacy policy](https://sunolta.shop/us/privacy)
+- [Contact](https://sunolta.shop/us/contact)
