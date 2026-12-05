@@ -1,0 +1,28 @@
+# ใบตีน้ำรุ่นทุ่นชิ้นเดียว Ø 50 cm
+
+อะไหล่สำหรับเครื่องตีน้ำ SUNOLTA ขนาด: Ø 50 cm ใช้กับ: SC05 ทุ่นชิ้นเดียว จำนวนที่ใช้ต่อเครื่องเป็นไปตามโครงสร้างของแต่ละรุ่น ใบตีน้ำมีสามขนาด: มาตรฐาน 64 cm (ใหญ่ที่สุด) รุ่นทุ่นชิ้นเดียว 50 cm และรุ่นความเร็วสูง 45 cm สอบถามราคา: แจ้งรุ่นเครื่องตีน้ำของคุณและจำนวนที่ต้องการมาให้เรา
+
+- URL: https://sunolta.shop/th/products/one-piece-paddle-wheel-50-cm
+- Availability: Out of stock
+
+## Variants
+
+Prices are excl. VAT. Company accounts may see negotiated prices after signing in.
+
+| Options | SKU | Price | Availability | Variant ID |
+| --- | --- | --- | --- | --- |
+
+
+## Buy
+
+- Add to cart: POST `quantity[{variant_id}]={n}` (form-encoded, one field per variant) to https://sunolta.shop/th/cart/add
+- Checkout link: https://sunolta.shop/buy/{variant_id}:{quantity}?context/address_country=TH
+- Larger orders can request a quote from the cart after signing in to a company account.
+
+## Policies
+
+- [Shipping information](https://sunolta.shop/th/shipping)
+- [Return policy](https://sunolta.shop/th/returns)
+- [Terms of service](https://sunolta.shop/th/terms)
+- [Privacy policy](https://sunolta.shop/th/privacy)
+- [Contact](https://sunolta.shop/th/contact)

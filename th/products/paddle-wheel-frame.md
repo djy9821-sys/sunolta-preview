@@ -1,0 +1,28 @@
+# โครงเครื่องตีน้ำ
+
+อะไหล่สำหรับเครื่องตีน้ำ SUNOLTA ขนาด: หนา 1.5 mm / 1.1 mm ใช้กับ: ตามรุ่น น้ำหนัก: แบบใบตีน้ำ 4 ใบ: ประมาณ 5.3 kg จำนวนที่ใช้ต่อเครื่องเป็นไปตามโครงสร้างของแต่ละรุ่น ใบตีน้ำมีสามขนาด: มาตรฐาน 64 cm (ใหญ่ที่สุด) รุ่นทุ่นชิ้นเดียว 50 cm และรุ่นความเร็วสูง 45 cm สอบถามราคา: แจ้งรุ่นเครื่องตีน้ำของคุณและจำนวนที่ต้องการมาให้เรา
+
+- URL: https://sunolta.shop/th/products/paddle-wheel-frame
+- Availability: Out of stock
+
+## Variants
+
+Prices are excl. VAT. Company accounts may see negotiated prices after signing in.
+
+| Options | SKU | Price | Availability | Variant ID |
+| --- | --- | --- | --- | --- |
+
+
+## Buy
+
+- Add to cart: POST `quantity[{variant_id}]={n}` (form-encoded, one field per variant) to https://sunolta.shop/th/cart/add
+- Checkout link: https://sunolta.shop/buy/{variant_id}:{quantity}?context/address_country=TH
+- Larger orders can request a quote from the cart after signing in to a company account.
+
+## Policies
+
+- [Shipping information](https://sunolta.shop/th/shipping)
+- [Return policy](https://sunolta.shop/th/returns)
+- [Terms of service](https://sunolta.shop/th/terms)
+- [Privacy policy](https://sunolta.shop/th/privacy)
+- [Contact](https://sunolta.shop/th/contact)
