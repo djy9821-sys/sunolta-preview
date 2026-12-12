@@ -1,0 +1,40 @@
+# BKGS স্ট্যান্ডার্ড স্মার্ট ফিডার · সেমি-অটো · হাই-স্পিড
+
+BKGS সিরিজের স্ট্যান্ডার্ড স্মার্ট ফিডার (সেমি-অটো · হাই-স্পিড): এটি ইউনিটের নিচের ঘূর্ণায়মান চাকতি থেকে সরাসরি ফিড নিক্ষেপ করে, পাড়ের একটি নির্দিষ্ট স্থান থেকে পাখার মতো 160° জুড়ে। 2, 3, 4 বা 6 বস্তার হপার বেছে নিন। নিক্ষেপ দূরত্ব 2,850 rpm-এ ≤20 m; ডিসপ্লে: LED ডিজিট + বোতাম; নির্ধারিত সময়ে চালু: না; ফিডিং এলাকা সমন্বয়যোগ্য: না।
+
+**সব ভার্সন**
+একটানা ফিডিং, নির্ধারিত সময়ে বন্ধ এবং খালি হলে স্বয়ংক্রিয় বন্ধ; কভারেজ সর্বোচ্চ 480 m², পাখার মতো 160° জুড়ে, প্রতি 6 মিনিটে সর্বোচ্চ 40 kg; কম্পন 1–16 লেভেল, প্রতিবার ফিডিং 1–16 সেকেন্ড, বিরতি 1–1,999 সেকেন্ড। 220 V, 50 Hz (অনুরোধ সাপেক্ষে 60 Hz)। ভাসমান স্প্রেডার বা ফিড পাইপ নেই: 360° ফিডিংয়ের জন্য নিউম্যাটিক স্মার্ট ফিডার দেখুন।
+
+**হপারের সাইজ**
+- 2 বস্তা: 90 kg ডুবন্ত ফিড বা 60 kg ভাসমান ফিড · 260 / 150 W · প্যাকিং 59 × 59 × 90 cm, 0.313 m³, নিট ওজন 22 kg।
+- 3 বস্তা: 120 kg ডুবন্ত বা 80 kg ভাসমান · 300 / 180 W · প্যাকিং 52 × 68 × 68 cm, 0.240 m³, নিট ওজন 24 kg।
+- 4 বস্তা: 160 kg ডুবন্ত বা 100 kg ভাসমান · 300 / 180 W · প্যাকিং 68 × 68 × 68 cm, 0.314 m³, নিট ওজন 25 kg।
+- 6 বস্তা: 240 kg ডুবন্ত বা 150 kg ভাসমান · 300 / 180 W · প্যাকিং 83 × 90 × 90 cm, 0.672 m³, নিট ওজন 30 kg।
+
+- URL: https://sunolta.shop/bd/products/bkgs-smart-feeder
+- Availability: In stock
+
+## Variants
+
+Prices are excl. VAT. Company accounts may see negotiated prices after signing in.
+
+| Options | SKU | Price | Availability | Variant ID |
+| --- | --- | --- | --- | --- |
+| হপার: 2 বস্তা | BKGS-02F | $101 | In stock | `variant_01M8C4B0KWWWEV44BCER4GPB1C` |
+| হপার: 3 বস্তা | BKGS-03F | $128 | In stock | `variant_01M8C4B0KWVBX6MDRG91Q7PQQV` |
+| হপার: 4 বস্তা | BKGS-04F | $145 | In stock | `variant_01M8C4B0KWTBTHKCPCB3R7WAXP` |
+| হপার: 6 বস্তা | BKGS-06F | $168 | In stock | `variant_01M8C4B0KWAZ7MYZRAR6429ZWZ` |
+
+## Buy
+
+- Add to cart: POST `quantity[{variant_id}]={n}` (form-encoded, one field per variant) to https://sunolta.shop/bd/cart/add
+- Checkout link: https://sunolta.shop/buy/{variant_id}:{quantity}?context/address_country=BD
+- Larger orders can request a quote from the cart after signing in to a company account.
+
+## Policies
+
+- [Shipping information](https://sunolta.shop/bd/shipping)
+- [Return policy](https://sunolta.shop/bd/returns)
+- [Terms of service](https://sunolta.shop/bd/terms)
+- [Privacy policy](https://sunolta.shop/bd/privacy)
+- [Contact](https://sunolta.shop/bd/contact)
